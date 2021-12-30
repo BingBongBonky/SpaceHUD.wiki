@@ -9,7 +9,7 @@ Click [here](https://github.com/BingBongBonky/SpaceHud/releases) to find the lat
 ```
 tf
 └── custom
-    └── SpaceHUD
+    └── spacehud
         ├── _customizations
         ├── materials
         ├── resource
@@ -19,7 +19,8 @@ tf
 You can delete any files that aren't listed here.
 
 Note: Your file structure should be custom and then the hud folder with the hud items inside.
-* Correct: ```...tf/custom/SpaceHUD-release```
+* Correct: ```...tf/custom/spacehud```
+* Correct: ```...tf/custom/SpaceHUD-release``` (This is the direct download)
 * Incorrect: ```...tf/SpaceHUD-release```
 * Incorrect: ```...tf/custom/materials```
 Anything that isn't the first one is incorrect as well. 
