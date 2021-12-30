@@ -6,5 +6,4 @@
 
 ## Customization
 * **[Basic Customizations](https://github.com/BingBongBonky/SpaceHUD/wiki/Basic-Customizations)**
-* **[Customizing Bookmarks](https://github.com/BingBongBonky/SpaceHUD/wiki/Bookmark-Customization)**
 * **[Changing the Background](https://github.com/BingBongBonky/SpaceHUD/wiki/Changing-the-Background)**
