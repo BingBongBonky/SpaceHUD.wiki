@@ -7,6 +7,7 @@ It's fairly easy getting started editing HUDs. I recommend getting a text editor
 I personally use and would recommend [Microsoft Visual Studio Code](https://code.visualstudio.com/) which also works on Mac. Other options include [Notepad++](http://notepad-plus-plus.org/) for Windows and [Sublime](http://www.sublimetext.com/3)
 
 # **Contact Me**
+You can message me any time but I likely will not be online. Give me some time to respond.
 ### Discord
 King Stupid#7555
 ### Steam
