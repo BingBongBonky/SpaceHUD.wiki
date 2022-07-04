@@ -16,7 +16,6 @@ tf
         ├── scripts
         └── info.vdf
 ```
-You can delete any files that aren't listed here.
 
 Note: Your file structure should be custom and then the hud folder with the hud items inside.
 * Correct: ```...tf/custom/spacehud```
